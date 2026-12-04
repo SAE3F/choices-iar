@@ -6,6 +6,7 @@ import {
   Filter, Sparkles, BookOpen
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { scoreAnswer, getAnswerScore, roundScore } from '../utils/scoring';
 
 const AREA_STYLES = {
   'Clínica Médica': { backgroundColor: 'var(--dc-tint)', color: 'var(--dc)' },
@@ -230,18 +231,14 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
     }
   };
 
-  // Submit and grade answer
+  // Submit and grade answer (supports partial credit on multiple-choice)
   const submitAnswer = (optionsToValidate = selectedOptions) => {
     if (optionsToValidate.length === 0 || !currentQ) return;
 
     const correctArr = (currentQ.correct_options || currentQ.correct_answers || []).map(a => a.trim().toUpperCase());
-    const userArr = optionsToValidate.map(a => a.trim().toUpperCase());
+    const result = scoreAnswer(optionsToValidate, correctArr);
 
-    const isCorrect = correctArr.length > 0 &&
-      correctArr.length === userArr.length &&
-      correctArr.sort().every((val, idx) => val === userArr.sort()[idx]);
-
-    if (isCorrect) {
+    if (result.isCorrect) {
       try {
         confetti({
           particleCount: 30,
@@ -256,7 +253,12 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
       ...prev,
       [currentQ.id]: {
         selected: optionsToValidate,
-        isCorrect: isCorrect,
+        isCorrect: result.isCorrect,
+        isPartial: result.isPartial,
+        score: result.score,
+        hits: result.hits,
+        wrong: result.wrong,
+        totalCorrect: result.totalCorrect,
         timestamp: Date.now()
       }
     }));
@@ -357,10 +359,12 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
     return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
   };
 
-  // Score metrics
+  // Score metrics (with partial credit sum)
   const totalInFilter = activeQuestions.length;
   const answeredInFilter = activeQuestions.filter(q => userAnswers[q.id]);
-  const correctInFilter = answeredInFilter.filter(q => userAnswers[q.id]?.isCorrect).length;
+  const correctInFilter = roundScore(
+    answeredInFilter.reduce((acc, q) => acc + getAnswerScore(userAnswers[q.id]), 0)
+  );
   const scorePercent = answeredInFilter.length > 0
     ? Math.round((correctInFilter / answeredInFilter.length) * 100)
     : 0;
@@ -890,17 +894,25 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
               style={
                 recordedState?.isCorrect
                   ? { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage)', color: '#1e3a25' }
-                  : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: '#5a1e09' }
+                  : getAnswerScore(recordedState) > 0
+                    ? { backgroundColor: 'var(--ochre-tint)', borderColor: '#d7b16a', color: '#5c420c' }
+                    : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: '#5a1e09' }
               }
             >
               {recordedState?.isCorrect ? (
                 <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--sage-deep)' }} />
+              ) : getAnswerScore(recordedState) > 0 ? (
+                <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: '#9c7118' }} />
               ) : (
                 <XCircle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--clay-deep)' }} />
               )}
               <div className="text-sm">
                 <p className="font-display font-bold">
-                  {recordedState?.isCorrect ? '¡Respuesta Correcta!' : 'Respuesta Incorrecta'}
+                  {recordedState?.isCorrect
+                    ? '¡Respuesta Correcta! (+1)'
+                    : getAnswerScore(recordedState) > 0
+                      ? `Respuesta Parcial (+${getAnswerScore(recordedState)} pts — ${recordedState.hits} de ${recordedState.totalCorrect}${recordedState.wrong > 0 ? `, ${recordedState.wrong} errónea(s)` : ''})`
+                      : 'Respuesta Incorrecta (0 pts)'}
                 </p>
                 <p className="mt-0.5 text-xs opacity-90 flex flex-wrap items-center gap-2">
                   <span>
@@ -963,9 +975,12 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
               const ans = userAnswers[q.id];
               let dotStyle = { backgroundColor: 'var(--cream-2)', color: 'var(--ink-soft)' };
               if (ans) {
-                dotStyle = ans.isCorrect
+                const s = getAnswerScore(ans);
+                dotStyle = s === 1
                   ? { backgroundColor: 'var(--sage-deep)', color: '#fff' }
-                  : { backgroundColor: 'var(--clay)', color: '#fff' };
+                  : s > 0
+                    ? { backgroundColor: '#c99738', color: '#fff' }
+                    : { backgroundColor: 'var(--clay)', color: '#fff' };
               }
               if (idx === currentIndex) {
                 dotStyle = { ...dotStyle, outline: '2px solid var(--ink)', outlineOffset: '2px' };

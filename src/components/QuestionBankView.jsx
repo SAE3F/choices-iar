@@ -2,9 +2,10 @@ import React, { useState, useEffect, useMemo } from 'react';
 import {
   CheckCircle2, XCircle, ChevronLeft, ChevronRight,
   RotateCcw, Bookmark, BookmarkCheck, HelpCircle, Check,
-  Search, AlertTriangle, Sparkles, Filter
+  Search, AlertTriangle, AlertCircle, Sparkles, Filter
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { scoreAnswer, getAnswerScore, roundScore } from '../utils/scoring';
 
 const AREA_STYLES = {
   'Clínica Médica': { backgroundColor: 'var(--dc-tint)', color: 'var(--dc)' },
@@ -120,24 +121,23 @@ export default function QuestionBankView({ questions }) {
   const handleSubmitAnswer = () => {
     if (!currentQ || selectedOptions.length === 0) return;
 
-    const correctSet = new Set(currentQ.correct_answers);
-    const selectedSet = new Set(selectedOptions);
-
-    let isCorrect = false;
-    if (correctSet.size === selectedSet.size) {
-      isCorrect = [...correctSet].every(item => selectedSet.has(item));
-    }
+    const result = scoreAnswer(selectedOptions, currentQ.correct_answers);
 
     const answerRecord = {
       selected: selectedOptions,
-      isCorrect,
+      isCorrect: result.isCorrect,
+      isPartial: result.isPartial,
+      score: result.score,
+      hits: result.hits,
+      wrong: result.wrong,
+      totalCorrect: result.totalCorrect,
       timestamp: Date.now()
     };
 
     setUserAnswers(prev => ({ ...prev, [currentQ.id]: answerRecord }));
     setIsAnswered(true);
 
-    if (isCorrect) {
+    if (result.isCorrect) {
       confetti({
         particleCount: 50,
         spread: 60,
@@ -163,10 +163,12 @@ export default function QuestionBankView({ questions }) {
   };
 
   const answeredInFilter = filteredQuestions.filter(q => userAnswers[q.id]);
-  const correctInFilter = answeredInFilter.filter(q => userAnswers[q.id].isCorrect);
+  const correctScoreInFilter = roundScore(
+    answeredInFilter.reduce((acc, q) => acc + getAnswerScore(userAnswers[q.id]), 0)
+  );
   const totalInFilter = filteredQuestions.length;
   const scorePercent = answeredInFilter.length > 0
-    ? Math.round((correctInFilter.length / answeredInFilter.length) * 100)
+    ? Math.round((correctScoreInFilter / answeredInFilter.length) * 100)
     : 0;
 
   if (!currentQ) {
@@ -587,8 +589,16 @@ export default function QuestionBankView({ questions }) {
           <div
             className="mt-6 p-5 sm:p-6 rounded-2xl border space-y-3 transition-all"
             style={{
-              backgroundColor: recordedState?.isCorrect ? '#f2f8f3' : '#fcf1ee',
-              borderColor: recordedState?.isCorrect ? 'var(--sage)' : '#ecc8bd',
+              backgroundColor: recordedState?.isCorrect
+                ? '#f2f8f3'
+                : getAnswerScore(recordedState) > 0
+                  ? 'var(--ochre-tint)'
+                  : '#fcf1ee',
+              borderColor: recordedState?.isCorrect
+                ? 'var(--sage)'
+                : getAnswerScore(recordedState) > 0
+                  ? '#d7b16a'
+                  : '#ecc8bd',
             }}
           >
             <div className="flex items-center space-x-2">
@@ -596,14 +606,21 @@ export default function QuestionBankView({ questions }) {
                 <>
                   <CheckCircle2 className="w-5 h-5" style={{ color: 'var(--sage-deep)' }} />
                   <span className="font-display font-bold text-base" style={{ color: 'var(--sage-deep)' }}>
-                    ¡Correcto!
+                    ¡Correcto! (+1)
+                  </span>
+                </>
+              ) : getAnswerScore(recordedState) > 0 ? (
+                <>
+                  <AlertCircle className="w-5 h-5" style={{ color: '#9c7118' }} />
+                  <span className="font-display font-bold text-base" style={{ color: '#5c420c' }}>
+                    Respuesta Parcial (+{getAnswerScore(recordedState)} pts — {recordedState.hits} de {recordedState.totalCorrect}{recordedState.wrong > 0 ? `, ${recordedState.wrong} errónea(s)` : ''})
                   </span>
                 </>
               ) : (
                 <>
                   <XCircle className="w-5 h-5" style={{ color: 'var(--clay-deep)' }} />
                   <span className="font-display font-bold text-base" style={{ color: 'var(--clay-deep)' }}>
-                    Respuesta incorrecta
+                    Respuesta incorrecta (0 pts)
                   </span>
                 </>
               )}
@@ -636,9 +653,12 @@ export default function QuestionBankView({ questions }) {
               const ans = userAnswers[q.id];
               let dotStyle = { backgroundColor: 'var(--cream-2)', color: 'var(--ink-soft)' };
               if (ans) {
-                dotStyle = ans.isCorrect
+                const s = getAnswerScore(ans);
+                dotStyle = s === 1
                   ? { backgroundColor: 'var(--sage-deep)', color: '#fff' }
-                  : { backgroundColor: 'var(--clay)', color: '#fff' };
+                  : s > 0
+                    ? { backgroundColor: '#c99738', color: '#fff' }
+                    : { backgroundColor: 'var(--clay)', color: '#fff' };
               }
               if (globalIdx === currentIndex) {
                 dotStyle = { ...dotStyle, outline: '2px solid var(--ink)', outlineOffset: '2px' };

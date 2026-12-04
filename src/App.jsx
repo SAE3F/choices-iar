@@ -12,6 +12,7 @@ import milestonesData from './data/milestones.json';
 import labValuesData from './data/lab_values.json';
 import megaQuestionsData from './data/mega_question_bank.json';
 import changedAuditInfo from './data/changed_question_ids.json';
+import { getAnswerScore, roundScore } from './utils/scoring';
 
 // Reset saved progress ONLY for questions whose options or correct answers changed in the medical audit
 try {
@@ -44,10 +45,11 @@ export default function App() {
         let correct = 0;
         let incorrect = 0;
         values.forEach(v => {
-          if (v.isCorrect) correct++;
-          else incorrect++;
+          const s = getAnswerScore(v);
+          correct += s;
+          incorrect += (1 - s);
         });
-        return { correct, incorrect };
+        return { correct: roundScore(correct), incorrect: roundScore(incorrect) };
       }
       return JSON.parse(localStorage.getItem('iar_global_stats') || '{"correct": 0, "incorrect": 0}');
     } catch {
