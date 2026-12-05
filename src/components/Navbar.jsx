@@ -50,7 +50,7 @@ export default function Navbar({ activeTab, setActiveTab, stats, onResetStats })
                 </span>
               </div>
               <p className="text-xs hidden lg:block" style={{ color: 'var(--ink-faint)' }}>
-                Internado Anual Rotatorio • 26 Exámenes • 516 Choices
+                Internado Anual Rotatorio • 38 Exámenes • 855 Choices
               </p>
             </div>
           </div>

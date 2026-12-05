@@ -289,11 +289,10 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
   // SIMULACRO AL AZAR (CASE-CHAINING ENGINE)
   // ==========================================
   const startRandomSimulacro = () => {
-    // 1. Build initial candidate pool
-    let candidatePool = [...allExamQuestions];
-    if (simulacroIncludeBank) {
-      candidatePool = candidatePool.concat(formattedBankQuestions);
-    }
+    // 1. Build initial candidate pool (Mega Rejunte unique questions are already in exams.json)
+    let candidatePool = simulacroIncludeBank
+      ? [...allExamQuestions]
+      : allExamQuestions.filter(q => q.examId !== 'mega-rejunte');
 
     // Filter by specialty if selected
     if (simulacroArea !== 'all') {
