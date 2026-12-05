@@ -1,10 +1,9 @@
 import React from 'react';
-import { BookOpen, CheckCircle2, Activity, Brain, Stethoscope, RefreshCw, HelpCircle } from 'lucide-react';
+import { BookOpen, CheckCircle2, Activity, Brain, Stethoscope, RefreshCw } from 'lucide-react';
 
 export default function Navbar({ activeTab, setActiveTab, stats, onResetStats }) {
   const navItems = [
     { id: 'quiz', label: 'Exámenes IAR', shortLabel: 'Exámenes', icon: CheckCircle2 },
-    { id: 'bank', label: 'Mega Rejunte (Banco)', shortLabel: 'Mega Rejunte', icon: HelpCircle },
     { id: 'theory', label: 'Teoría Completa', shortLabel: 'Teoría', icon: BookOpen },
     { id: 'milestones', label: 'Neurodesarrollo', shortLabel: 'Neurodesarrollo', icon: Brain },
     { id: 'labs', label: 'Laboratorio', shortLabel: 'Laboratorio', icon: Activity },

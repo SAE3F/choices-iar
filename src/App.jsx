@@ -4,13 +4,11 @@ import QuizView from './components/QuizView';
 import TheoryView from './components/TheoryView';
 import MilestonesView from './components/MilestonesView';
 import LabValuesView from './components/LabValuesView';
-import QuestionBankView from './components/QuestionBankView';
 
 import examsData from './data/exams.json';
 import theoryData from './data/theory.json';
 import milestonesData from './data/milestones.json';
 import labValuesData from './data/lab_values.json';
-import megaQuestionsData from './data/mega_question_bank.json';
 import changedAuditInfo from './data/changed_question_ids.json';
 import { getAnswerScore, roundScore } from './utils/scoring';
 
@@ -106,7 +104,6 @@ export default function App() {
         {activeTab === 'quiz' && (
           <QuizView
             exams={examsData}
-            megaQuestions={megaQuestionsData}
             initialArea={targetQuizArea}
           />
         )}
@@ -127,12 +124,6 @@ export default function App() {
         {activeTab === 'labs' && (
           <LabValuesView
             labValues={labValuesData}
-          />
-        )}
-
-        {activeTab === 'bank' && (
-          <QuestionBankView
-            questions={megaQuestionsData}
           />
         )}
       </main>
