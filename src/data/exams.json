@@ -1,5 +1,755 @@
 [
   {
+    "id": "2026-noviembre",
+    "title": "Examen IAR Noviembre 2026",
+    "year": 2026,
+    "month": 11,
+    "is_official": true,
+    "total_questions": 20,
+    "questions": [
+      {
+        "id": "2026-noviembre_q1_1",
+        "number": 1,
+        "pdf_page": null,
+        "prompt": "Usted atiende en maternidad a un recién nacido de término (39 semanas, peso 3.350 g), hijo de madre sana con serologías negativas, previo al alta hospitalaria. ¿Qué vacunas del Calendario Nacional le corresponde indicar en esta etapa? (Marque 2 opciones)",
+        "options": [
+          {
+            "id": "A",
+            "text": "BCG (dosis única antes del egreso de la maternidad)"
+          },
+          {
+            "id": "B",
+            "text": "Vacuna contra la Hepatitis B (dentro de las primeras 12 horas de vida)"
+          },
+          {
+            "id": "C",
+            "text": "Quíntuple celular (pentavalente)"
+          },
+          {
+            "id": "D",
+            "text": "Triple viral (SRP)"
+          },
+          {
+            "id": "E",
+            "text": "Antineumocócica conjugada 13-valente"
+          }
+        ],
+        "correct_answers": [
+          "A",
+          "B"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": true,
+        "area": "Pediatría",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Al nacimiento (y antes del egreso de la maternidad si pesa ≥1500/2000 g según norma) corresponden la vacuna BCG y la primera dosis de Hepatitis B (idealmente dentro de las primeras 12 horas de vida)."
+      },
+      {
+        "id": "2026-noviembre_q2_2",
+        "number": 2,
+        "pdf_page": null,
+        "prompt": "Concurre al control de niño sano un lactante con esquema de vacunación completo hasta la fecha. La madre consulta cuándo debe recibir la vacuna contra la Hepatitis A según el Calendario Nacional de Vacunación argentino.",
+        "options": [
+          {
+            "id": "A",
+            "text": "A los 2 y 4 meses de vida"
+          },
+          {
+            "id": "B",
+            "text": "A los 6 meses de vida"
+          },
+          {
+            "id": "C",
+            "text": "A los 12 meses de vida (única dosis)"
+          },
+          {
+            "id": "D",
+            "text": "A los 18 meses y refuerzo al ingreso escolar"
+          }
+        ],
+        "correct_answers": [
+          "C"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Pediatría",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): En el Calendario Nacional argentino la vacuna contra Hepatitis A se aplica como dosis única a los 12 meses de vida."
+      },
+      {
+        "id": "2026-noviembre_q3_3",
+        "number": 3,
+        "pdf_page": null,
+        "prompt": "Un niño de 4 años consulta por edema bipalpebral matutino y edema progresivo en miembros inferiores y escroto de 5 días de evolución. Normotenso, sin hematuria. Laboratorio: albúmina 1,9 g/dL, colesterol total 310 mg/dL, proteinuria en rango nefrótico (>50 mg/kg/día), función renal normal y C3 normal. ¿Cuáles son las conductas iniciales más adecuadas? (Marque 2 opciones)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Iniciar corticoterapia oral (meprednisona/prednisona)"
+          },
+          {
+            "id": "B",
+            "text": "Indicar dieta hiposódica, control diario de peso/diuresis y pautas de alarma"
+          },
+          {
+            "id": "C",
+            "text": "Realizar biopsia renal percutánea de inmediato"
+          },
+          {
+            "id": "D",
+            "text": "Indicar furosemida endovenosa en bolo de rutina"
+          },
+          {
+            "id": "E",
+            "text": "Iniciar antibiótico profiláctico con penicilina oral"
+          }
+        ],
+        "correct_answers": [
+          "A",
+          "B"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": true,
+        "area": "Pediatría",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): El síndrome nefrótico idiopático típico en preescolares (normotenso, C3 normal, sin hematuria) se trata inicialmente con corticoides orales y medidas de sostén (restricción de sodio, control de peso/diuresis). La biopsia se reserva para formas corticorresistentes o atípicas."
+      },
+      {
+        "id": "2026-noviembre_q4_4",
+        "number": 4,
+        "pdf_page": null,
+        "prompt": "Un niño de 8 años con antecedente de asma bronquial presenta sibilancias y tos seca 3 a 4 veces por semana que limitan su actividad física en educación física y despertares nocturnos 2 veces por mes. Su espirometría muestra obstrucción leve reversible con broncodilatador. ¿Cuáles son las dos conductas terapéuticas más adecuadas? (Marque 2 opciones)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Indicar corticoide inhalado en dosis bajas como tratamiento controlador diario (ej. budesonida)"
+          },
+          {
+            "id": "B",
+            "text": "Indicar salbutamol inhalado con aerocámara a demanda para rescate y verificar técnica inhalatoria"
+          },
+          {
+            "id": "C",
+            "text": "Indicar corticoides orales diarios de mantenimiento"
+          },
+          {
+            "id": "D",
+            "text": "Suspender toda actividad física escolar"
+          },
+          {
+            "id": "E",
+            "text": "Indicar salmeterol como monoterapia sin corticoide inhalado"
+          }
+        ],
+        "correct_answers": [
+          "A",
+          "B"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": true,
+        "area": "Pediatría",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): En el asma persistente leve/moderada, la base del tratamiento son los corticoides inhalados diarios como controladores, asociados a beta-2 de acción corta (salbutamol) con aerocámara para rescate y educación sobre la técnica inhalatoria."
+      },
+      {
+        "id": "2026-noviembre_q5_5",
+        "number": 5,
+        "pdf_page": null,
+        "prompt": "Un hombre de 64 años con diabetes mellitus tipo 2 e insuficiencia cardíaca crónica con fracción de eyección reducida (FEy 35%) concurre a control. Se encuentra medicado con metformina 1700 mg/día, enalapril, bisoprolol y espironolactona, con HbA1c de 7,8%. ¿Qué fármaco antidiabético es de elección agregar por su beneficio demostrado sobre la insuficiencia cardíaca?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Inhibidor de SGLT2 (empagliflozina o dapagliflozina)"
+          },
+          {
+            "id": "B",
+            "text": "Pioglitazona (tiazolidinediona)"
+          },
+          {
+            "id": "C",
+            "text": "Glibenclamida"
+          },
+          {
+            "id": "D",
+            "text": "Saxagliptina"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Los inhibidores de SGLT2 (empagliflozina, dapagliflozina) reducen hospitalizaciones por insuficiencia cardíaca y mortalidad cardiovascular en pacientes con IC con FEy reducida, independientemente del control glucémico. Las glitazonas están contraindicadas."
+      },
+      {
+        "id": "2026-noviembre_q6_6",
+        "number": 6,
+        "pdf_page": null,
+        "prompt": "Una paciente de 58 años con diabetes mellitus tipo 2 de 10 años de evolución, en tratamiento con metformina 2000 mg/día y glimepirida 4 mg/día con buena adherencia a dieta y ejercicio, consulta por poliuria, polidipsia y pérdida de 4 kg en los últimos 2 meses. Laboratorio: glucemia en ayunas 275 mg/dL, HbA1c 10,4%, sin cetonuria. ¿Qué conducta terapéutica agrega?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Iniciar insulinización basal (ej. insulina NPH nocturna o glargina)"
+          },
+          {
+            "id": "B",
+            "text": "Aumentar la dosis de metformina a 3500 mg/día"
+          },
+          {
+            "id": "C",
+            "text": "Suspender toda medicación oral y dejar solo dieta"
+          },
+          {
+            "id": "D",
+            "text": "Agregar únicamente acarbosa"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Ante fracaso de doble terapia oral con HbA1c >10% y síntomas catabólicos (poliuria, pérdida de peso), está indicado iniciar insulina basal."
+      },
+      {
+        "id": "2026-noviembre_q7_7",
+        "number": 7,
+        "pdf_page": null,
+        "prompt": "Un hombre de 74 años consulta por notar una tumoración en la región inguinal derecha desde hace 4 meses, que aumenta de tamaño al toser o hacer esfuerzos y desaparece al acostarse. Al examen físico se palpa una protrusión blanda, indolora, por encima del ligamento inguinal, fácilmente reductible, sin signos inflamatorios. ¿Cuál es el diagnóstico y la conducta más adecuada?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Hernia inguinal no complicada; programar reparación quirúrgica electiva (hernioplastia)"
+          },
+          {
+            "id": "B",
+            "text": "Hernia estrangulada; laparotomía exploradora de urgencia"
+          },
+          {
+            "id": "C",
+            "text": "Aneurisma femoral; anticoagulación inmediata"
+          },
+          {
+            "id": "D",
+            "text": "Adenopatía inguinal reactiva; antibioticoterapia empírica"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Cirugía",
+        "case_title": "Caso Clínico: Varón de 74 años",
+        "case_vignette": "Un hombre de 74 años consulta por notar una tumoración en la región inguinal derecha desde hace 4 meses, que aumenta de tamaño al toser o hacer esfuerzos y desaparece al acostarse. Al examen físico se palpa una protrusión blanda, indolora, por encima del ligamento inguinal, fácilmente reductible, sin signos inflamatorios.",
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Una tumoración inguinal reductible que protruye con la maniobra de Valsalva y es indolora corresponde a una hernia inguinal no complicada, cuya indicación en paciente apto es la hernioplastia programada."
+      },
+      {
+        "id": "2026-noviembre_q8_8",
+        "number": 8,
+        "pdf_page": null,
+        "prompt": "En relación con el paciente anterior, ¿qué estudio complementario solicita para confirmar el diagnóstico antes de planificar la cirugía?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ninguno; el diagnóstico de hernia inguinal es clínico"
+          },
+          {
+            "id": "B",
+            "text": "Tomografía computada de abdomen y pelvis con contraste oral y EV"
+          },
+          {
+            "id": "C",
+            "text": "Resonancia magnética de pared abdominal"
+          },
+          {
+            "id": "D",
+            "text": "Videocolonoscopía diagnóstica"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Cirugía",
+        "case_title": "Caso Clínico: Varón de 74 años",
+        "case_vignette": "Un hombre de 74 años consulta por notar una tumoración en la región inguinal derecha desde hace 4 meses, que aumenta de tamaño al toser o hacer esfuerzos y desaparece al acostarse. Al examen físico se palpa una protrusión blanda, indolora, por encima del ligamento inguinal, fácilmente reductible, sin signos inflamatorios.",
+        "is_case_followup": true,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): El diagnóstico de hernia inguinal es eminentemente clínico mediante el examen físico; los estudios de imágenes (como ecografía) se reservan solo para casos dudosos u ocultos."
+      },
+      {
+        "id": "2026-noviembre_q9_9",
+        "number": 9,
+        "pdf_page": null,
+        "prompt": "Una mujer de 27 años consulta por aparición de adenopatías supraclaviculares y cervicales bilaterales indoloras, de consistencia duro-elástica, de 2 meses de evolución, acompañadas de fiebre vespertina, sudoración nocturna profusa y pérdida del 12% de su peso corporal. ¿Cuál es su sospecha diagnóstica y el método de confirmación?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Linfoma; realizar biopsia escisional de un ganglio linfático"
+          },
+          {
+            "id": "B",
+            "text": "Mononucleosis infecciosa; indicar amoxicilina y control en 15 días"
+          },
+          {
+            "id": "C",
+            "text": "Faringitis estreptocócica; hisopado de fauces"
+          },
+          {
+            "id": "D",
+            "text": "Toxoplasmosis ganglionar; punción aspiración con aguja fina únicamente"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": "Caso Clínico: Mujer de 27 años",
+        "case_vignette": "Una mujer de 27 años consulta por aparición de adenopatías supraclaviculares y cervicales bilaterales indoloras, de consistencia duro-elástica, de 2 meses de evolución, acompañadas de fiebre vespertina, sudoración nocturna profusa y pérdida del 12% de su peso corporal.",
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Adenopatías persistentes indoloras supraclaviculares/cervicales asociadas a síntomas B (fiebre, sudoración nocturna, descenso ponderal >10%) obligan a sospechar linfoma y confirmar mediante biopsia ganglionar escisional."
+      },
+      {
+        "id": "2026-noviembre_q10_10",
+        "number": 10,
+        "pdf_page": null,
+        "prompt": "Confirmado el diagnóstico histológico de linfoma en la paciente anterior, ¿cómo se realiza la estadificación inicial de la enfermedad?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tomografía computada de cuello, tórax, abdomen y pelvis (y/o PET-TC) según clasificación de Ann Arbor"
+          },
+          {
+            "id": "B",
+            "text": "Radiografía de tórax frente y ecografía cervical exclusivamente"
+          },
+          {
+            "id": "C",
+            "text": "Centellograma óseo corporal total y dosaje de CEA"
+          },
+          {
+            "id": "D",
+            "text": "Clasificación TNM mediante resonancia cerebral"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": "Caso Clínico: Mujer de 27 años",
+        "case_vignette": "Una mujer de 27 años consulta por aparición de adenopatías supraclaviculares y cervicales bilaterales indoloras, de consistencia duro-elástica, de 2 meses de evolución, acompañadas de fiebre vespertina, sudoración nocturna profusa y pérdida del 12% de su peso corporal.",
+        "is_case_followup": true,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Los linfomas se estadifican con imágenes corporales completas (TC de cuello, tórax, abdomen y pelvis o PET-TC) aplicando el sistema de Ann Arbor (estadios I–IV, A o B según síntomas)."
+      },
+      {
+        "id": "2026-noviembre_q11_11",
+        "number": 11,
+        "pdf_page": null,
+        "prompt": "Una mujer de 62 años consulta por distensión abdominal progresiva y pérdida de peso. Se realiza paracentesis diagnóstica que informa líquido ascítico ligeramente turbio, proteínas totales 3,8 g/dL y un gradiente albúmina suero-ascitis (GASA) de 0,7 g/dL. ¿Cuál es la etiología más probable?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Carcinomatosis peritoneal"
+          },
+          {
+            "id": "B",
+            "text": "Cirrosis hepática descompensada"
+          },
+          {
+            "id": "C",
+            "text": "Insuficiencia cardíaca derecha"
+          },
+          {
+            "id": "D",
+            "text": "Síndrome de Budd-Chiari"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Un GASA < 1,1 g/dL indica ascitis NO secundaria a hipertensión portal (exudado peritoneal), siendo sus causas principales la carcinomatosis peritoneal y la tuberculosis peritoneal."
+      },
+      {
+        "id": "2026-noviembre_q12_12",
+        "number": 12,
+        "pdf_page": null,
+        "prompt": "Un hombre de 38 años consulta por fiebre de 2 semanas de evolución, dolor en puntada de costado derecho y disnea progresiva. ¿Qué hallazgos semiológicos espera encontrar en la base pulmonar derecha si presenta un derrame pleural?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Matidez a la percusión, abolición de las vibraciones vocales y abolición del murmullo vesicular"
+          },
+          {
+            "id": "B",
+            "text": "Hipersonoridad a la percusión, abolición del murmullo vesicular y vibraciones vocales abolidas"
+          },
+          {
+            "id": "C",
+            "text": "Matidez a la percusión, aumento de las vibraciones vocales y soplo tubario"
+          },
+          {
+            "id": "D",
+            "text": "Sonoridad conservada con rales crepitantes teleinspiratorios"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": "Caso Clínico: Varón de 38 años",
+        "case_vignette": "Un hombre de 38 años consulta por fiebre de 2 semanas de evolución, dolor en puntada de costado derecho y disnea progresiva.",
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): La tríada semiológica clásica del derrame pleural es matidez hídrica (curva de Damoiseau) junto con disminución o abolición de las vibraciones vocales y del murmullo vesicular."
+      },
+      {
+        "id": "2026-noviembre_q13_13",
+        "number": 13,
+        "pdf_page": null,
+        "prompt": "En el paciente anterior se confirma derrame pleural derecho y se realiza toracocentesis: líquido amarillo citrino, relación proteínas LP/suero 0,68, LDH LP/suero 0,75, 85% de linfocitos y ADA (adenosina deaminasa) de 68 U/L. ¿Cuál es la etiología más probable del derrame?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Derrame pleural tuberculoso (exudado linfocitario)"
+          },
+          {
+            "id": "B",
+            "text": "Trasudado por insuficiencia cardíaca"
+          },
+          {
+            "id": "C",
+            "text": "Hidrotórax hepático"
+          },
+          {
+            "id": "D",
+            "text": "Empiema bacteriano agudo por neumococo"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": "Caso Clínico: Varón de 38 años",
+        "case_vignette": "Un hombre de 38 años consulta por fiebre de 2 semanas de evolución, dolor en puntada de costado derecho y disnea progresiva.",
+        "is_case_followup": true,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Cumple criterios de Light para exudado, con franco predominio linfocitario y ADA elevada (>40 U/L) en un adulto joven con cuadro subagudo febril, altamente sugestivo de pleuresía tuberculosa."
+      },
+      {
+        "id": "2026-noviembre_q14_14",
+        "number": 14,
+        "pdf_page": null,
+        "prompt": "Un joven de 21 años consulta por astenia, náuseas, coluria e ictericia de 5 días de evolución tras regresar de un viaje. Laboratorio: bilirrubina total 6,4 mg/dL (directa 4,8), AST 1.240 U/L, ALT 1.680 U/L, FAL 210 U/L. Serología: IgM anti-VHA positiva, HBsAg negativo, anti-VHC negativo. ¿Cuál es el diagnóstico?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Hepatitis viral aguda por virus A"
+          },
+          {
+            "id": "B",
+            "text": "Hepatitis B crónica"
+          },
+          {
+            "id": "C",
+            "text": "Síndrome de Gilbert"
+          },
+          {
+            "id": "D",
+            "text": "Colestasis extrahepática litiásica"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Patrón hepatocelular agudo marcado (transaminasas >1000 U/L con ALT > AST) acompañado de IgM anti-VHA positiva confirma hepatitis aguda por virus A."
+      },
+      {
+        "id": "2026-noviembre_q15_15",
+        "number": 15,
+        "pdf_page": null,
+        "prompt": "Un hombre de 50 años con antecedente de consumo crónico de alcohol consulta por astenia e ictericia leve. Laboratorio: AST 195 U/L, ALT 78 U/L, GGT 420 U/L, bilirrubina total 3,1 mg/dL, VCM 104 fL, serologías virales negativas (HBsAg negativo, anti-VHC negativo). ¿Cuál es el patrón y diagnóstico más probable?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Hepatitis alcohólica (relación AST/ALT > 2 y GGT elevada)"
+          },
+          {
+            "id": "B",
+            "text": "Hepatitis aguda por virus A"
+          },
+          {
+            "id": "C",
+            "text": "Hepatitis autoinmune"
+          },
+          {
+            "id": "D",
+            "text": "Hemocromatosis primaria"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): La elevación moderada de transaminasas con cociente AST/ALT > 2, acompañada de GGT muy elevada y macrocitosis (VCM >100), es característica de la hepatitis alcohólica."
+      },
+      {
+        "id": "2026-noviembre_q16_16",
+        "number": 16,
+        "pdf_page": null,
+        "prompt": "Una mujer de 42 años consulta por palparse un nódulo duro en la región anterior del cuello. Tiene antecedente de radioterapia cervical en la adolescencia por un tumor de cabeza y cuello. TSH normal. Ecografía: nódulo tiroideo sólido hipoecoico de 1,8 cm con microcalcificaciones. ¿Cuál es la conducta más adecuada?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Realizar punción aspiración con aguja fina (PAAF) guiada por ecografía"
+          },
+          {
+            "id": "B",
+            "text": "Control ecográfico en 12 meses sin intervención"
+          },
+          {
+            "id": "C",
+            "text": "Iniciar levotiroxina a dosis supresivas sin biopsia"
+          },
+          {
+            "id": "D",
+            "text": "Solicitar centellograma tiroideo y dar metimazol"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Cirugía",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Un nódulo tiroideo ≥1 cm con características sospechosas y el antecedente de radiación cervical previa obliga a realizar PAAF para descartar carcinoma papilar de tiroides."
+      },
+      {
+        "id": "2026-noviembre_q17_17",
+        "number": 17,
+        "pdf_page": null,
+        "prompt": "Un paciente con antecedente de infarto agudo de miocardio consulta por palpitaciones. Al examen físico se encuentra lúcido, normotenso, con pulso irregular débil. El ECG actual muestra taquicardia con QRS ancho (0,16 s), mientras que un ECG de hace 3 semanas presentaba QRS normal. ¿Cuál es la conducta terapéutica inicial más adecuada?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Amiodarona en bolo endovenoso y, si no responde, cardioversión eléctrica"
+          },
+          {
+            "id": "B",
+            "text": "Cardioversión eléctrica sincronizada de entrada"
+          },
+          {
+            "id": "C",
+            "text": "Masaje del seno carotídeo y, si no responde, amiodarona"
+          },
+          {
+            "id": "D",
+            "text": "Betabloqueantes endovenosos"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Clínica Médica",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): En un paciente con cardiopatía isquémica previa, una taquicardia de QRS ancho de novo debe asumirse como taquicardia ventricular. Si está hemodinámicamente estable, se inicia amiodarona IV y se procede a cardioversión si no revierte o se inestabiliza (si presentara shock o hipotensión severa, cardioversión eléctrica inmediata)."
+      },
+      {
+        "id": "2026-noviembre_q18_18",
+        "number": 18,
+        "pdf_page": null,
+        "prompt": "Una gestante de 33 semanas ingresa por dolor abdominal intenso de inicio brusco, hipertonía uterina y metrorragia oscura escasa, diagnosticándose desprendimiento prematuro de placenta normoinserta (DPPNI). ¿Con cuál de los siguientes antecedentes o patologías se relaciona con mayor frecuencia?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Hipertensión arterial crónica / preeclampsia"
+          },
+          {
+            "id": "B",
+            "text": "Diabetes gestacional leve controlada con dieta"
+          },
+          {
+            "id": "C",
+            "text": "Hipotiroidismo subclínico tratado"
+          },
+          {
+            "id": "D",
+            "text": "Infección urinaria baja del primer trimestre"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Tocoginecología",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): La hipertensión arterial (crónica o inducida por el embarazo / preeclampsia) es el principal factor de riesgo asociado al desprendimiento prematuro de placenta normoinserta."
+      },
+      {
+        "id": "2026-noviembre_q19_19",
+        "number": 19,
+        "pdf_page": null,
+        "prompt": "Una mujer de 31 años con diagnóstico previo de hipertensión arterial crónica cursa embarazo de 10 semanas. ¿Cuál de los siguientes fármacos antihipertensivos está CONTRAINDICADO durante el embarazo?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Enalapril (IECA)"
+          },
+          {
+            "id": "B",
+            "text": "Alfa-metildopa"
+          },
+          {
+            "id": "C",
+            "text": "Labetalol"
+          },
+          {
+            "id": "D",
+            "text": "Nifedipina de liberación prolongada"
+          }
+        ],
+        "correct_answers": [
+          "A"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": false,
+        "area": "Tocoginecología",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): Los IECA (enalapril) y ARA-II están contraindicados en el embarazo por toxicidad fetal grave (oligohidramnios, disgenesia renal, hipoplasia pulmonar). Los fármacos seguros son alfa-metildopa, labetalol y nifedipina."
+      },
+      {
+        "id": "2026-noviembre_q20_20",
+        "number": 20,
+        "pdf_page": null,
+        "prompt": "Un lactante de 30 días de vida es traído por ictericia persistente desde las primeras semanas, coluria que tiñe el pañal y deposiciones acólicas. Laboratorio: bilirrubina total 11 mg/dL (directa 8,2 mg/dL), fosfatasa alcalina (FAL) muy elevada y GGT aumentada. Ante la sospecha diagnóstica, ¿qué conducta solicita/indica? (Marque 2 opciones)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Solicitar ecografía hepatobiliar abdominal"
+          },
+          {
+            "id": "B",
+            "text": "Derivar en forma urgente a cirugía pediátrica / hepatología infantil para confirmar atresia de vías biliares (cirugía de Kasai antes de los 60 días)"
+          },
+          {
+            "id": "C",
+            "text": "Indicar luminoterapia y control ambulatorio en 30 días"
+          },
+          {
+            "id": "D",
+            "text": "Suspender la lactancia materna por sospecha de ictericia por leche materna"
+          },
+          {
+            "id": "E",
+            "text": "Tranquilizar a los padres explicando que es ictericia fisiológica"
+          }
+        ],
+        "correct_answers": [
+          "A",
+          "B"
+        ],
+        "official_key": [],
+        "has_official_key": false,
+        "is_multiple": true,
+        "area": "Pediatría",
+        "case_title": null,
+        "case_vignette": null,
+        "is_case_followup": false,
+        "key_status": "suggested_no_official",
+        "explanation": "💡 Caso y opciones reconstruidos desde punteo de examen para practicar (no oficial): La ictericia colestásica (bilirrubina directa alta, coluria, acolia, FAL y GGT muy elevadas) a los 30 días obliga a descartar atresia de vías biliares con ecografía abdominal y derivación urgente a cirugía/hepatología infantil para realizar la portoenteroanastomosis de Kasai idealmente antes de los 60 días de vida."
+      }
+    ]
+  },
+  {
     "id": "2026-junio",
     "title": "Examen IAR Junio 2026",
     "year": 2026,
