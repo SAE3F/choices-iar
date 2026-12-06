@@ -6,7 +6,7 @@ import {
   Filter, Sparkles, BookOpen
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
-import { scoreAnswer, getAnswerScore, roundScore } from '../utils/scoring';
+import { scoreAnswer, getAnswerScore, roundScore, getMaxSelections } from '../utils/scoring';
 
 const AREA_STYLES = {
   'Clínica Médica': { backgroundColor: 'var(--dc-tint)', color: 'var(--dc)' },
@@ -216,13 +216,15 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [activeQuestions.length, showSimulacroModal, showSimulacroSummary, lightboxPage]);
 
-  // Option selection handler
+  // Option selection handler (enforces maxSelections for multiple choice)
+  const maxSelections = getMaxSelections(currentQ);
   const toggleOption = (optId) => {
     if (isAnswered) return;
     if (currentQ.is_multiple) {
       if (selectedOptions.includes(optId)) {
         setSelectedOptions(selectedOptions.filter(id => id !== optId));
       } else {
+        if (maxSelections && selectedOptions.length >= maxSelections) return;
         setSelectedOptions([...selectedOptions, optId]);
       }
     } else {
@@ -344,11 +346,36 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
   };
 
   const exitSimulacro = () => {
-    if (window.confirm('¿Seguro que deseas salir del simulacro?')) {
-      setIsSimulacroActive(false);
-      setShowSimulacroSummary(false);
-      setCurrentIndex(0);
-    }
+    setShowSimulacroSummary(true);
+  };
+
+  const simulacroErrors = useMemo(() => {
+    return simulacroQuestions.filter(q => {
+      const rec = userAnswers[q.id];
+      return rec && getAnswerScore(rec) < 1;
+    });
+  }, [simulacroQuestions, userAnswers]);
+
+  const reviewSimulacroErrors = () => {
+    if (simulacroErrors.length === 0) return;
+    setSimulacroQuestions(simulacroErrors);
+    setShowSimulacroSummary(false);
+    setCurrentIndex(0);
+  };
+
+  const retrySimulacroErrors = () => {
+    if (simulacroErrors.length === 0) return;
+    const errIds = new Set(simulacroErrors.map(q => q.id));
+    setUserAnswers(prev => {
+      const next = { ...prev };
+      errIds.forEach(id => delete next[id]);
+      return next;
+    });
+    setSimulacroQuestions(simulacroErrors);
+    setShowSimulacroSummary(false);
+    setCurrentIndex(0);
+    setIsAnswered(false);
+    setSelectedOptions([]);
   };
 
   // Format timer seconds into MM:SS
@@ -445,7 +472,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
                 </span>
               </div>
               <p className="text-xs" style={{ color: 'var(--ink-soft)' }}>
-                Pregunta {currentIndex + 1} de {totalInFilter} • Respondidas: {answeredInFilter.length} • Aciertos: {correctInFilter}
+                Pregunta {currentIndex + 1} de {totalInFilter} • Respondidas: {answeredInFilter.length} • Aciertos: {correctInFilter} ({scorePercent}%)
               </p>
             </div>
           </div>
@@ -682,7 +709,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
                     borderColor: '#e4c7e1',
                   }}
                 >
-                  Selección Múltiple
+                  {maxSelections ? `Elegí ${maxSelections} opciones (${selectedOptions.length}/${maxSelections})` : 'Selección Múltiple'}
                 </span>
               )}
             </div>
@@ -877,7 +904,9 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
               style={{ backgroundColor: 'var(--clay)', boxShadow: 'var(--shadow-sm)' }}
             >
               {currentQ.is_multiple
-                ? `Confirmar Selección (${selectedOptions.length})`
+                ? maxSelections
+                  ? `Confirmar Selección (${selectedOptions.length}/${maxSelections})`
+                  : `Confirmar Selección (${selectedOptions.length})`
                 : selectedOptions.length === 0
                   ? 'Elegí una opción'
                   : `Confirmar respuesta (${selectedOptions[0]})`}
@@ -1166,6 +1195,12 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
               <h3 className="font-display font-bold text-xl mb-1" style={{ color: 'var(--ink)' }}>
                 Resultado del Simulacro
               </h3>
+              <p
+                className="text-3xl font-display font-extrabold my-2"
+                style={{ color: scorePercent >= 70 ? 'var(--sage-deep)' : 'var(--clay-deep)' }}
+              >
+                {scorePercent}% de aciertos
+              </p>
               <p className="text-xs" style={{ color: 'var(--ink-soft)' }}>
                 Tiempo invertido: {formatTime(simulacroTimerSeconds)}
               </p>
@@ -1185,24 +1220,47 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
                 <span className="block text-xl font-bold" style={{ color: 'var(--sage-deep)' }}>
                   {correctInFilter}
                 </span>
-                <span className="text-[11px]" style={{ color: 'var(--ink-faint)' }}>Correctas</span>
+                <span className="text-[11px]" style={{ color: 'var(--ink-faint)' }}>Puntaje</span>
               </div>
               <div>
                 <span className="block text-xl font-bold" style={{ color: 'var(--clay-deep)' }}>
-                  {answeredInFilter.length - correctInFilter}
+                  {roundScore(answeredInFilter.length - correctInFilter)}
                 </span>
-                <span className="text-[11px]" style={{ color: 'var(--ink-faint)' }}>Incorrectas</span>
+                <span className="text-[11px]" style={{ color: 'var(--ink-faint)' }}>Descontadas</span>
               </div>
             </div>
 
             <div className="space-y-2">
+              {simulacroErrors.length > 0 && (
+                <>
+                  <button
+                    onClick={retrySimulacroErrors}
+                    className="w-full py-2.5 text-white font-bold rounded-xl text-sm transition-all shadow-sm"
+                    style={{ backgroundColor: 'var(--clay)' }}
+                  >
+                    Practicar nuevamente los errores ({simulacroErrors.length})
+                  </button>
+                  <button
+                    onClick={reviewSimulacroErrors}
+                    className="w-full py-2.5 rounded-xl text-sm font-bold border transition-all"
+                    style={{ backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: 'var(--clay-deep)' }}
+                  >
+                    Rever errores de este simulacro ({simulacroErrors.length})
+                  </button>
+                </>
+              )}
               <button
                 onClick={() => {
                   setShowSimulacroSummary(false);
                   setIsSimulacroActive(false);
+                  setCurrentIndex(0);
                 }}
-                className="w-full py-2.5 text-white font-bold rounded-xl text-sm transition-all shadow-sm"
-                style={{ backgroundColor: 'var(--clay)' }}
+                className="w-full py-2.5 rounded-xl text-sm font-bold border transition-all"
+                style={{
+                  backgroundColor: simulacroErrors.length > 0 ? 'var(--cream)' : 'var(--clay)',
+                  borderColor: simulacroErrors.length > 0 ? 'var(--line-strong)' : 'var(--clay)',
+                  color: simulacroErrors.length > 0 ? 'var(--ink)' : '#ffffff',
+                }}
               >
                 Volver al Modo Práctica
               </button>
