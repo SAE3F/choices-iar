@@ -1,8 +1,11 @@
 import React, { useState } from 'react';
-import { Baby, Sparkles, AlertTriangle } from 'lucide-react';
+import { Baby, Sparkles, AlertTriangle, CheckCircle2, BookOpen } from 'lucide-react';
+import InlineQuizCard from './InlineQuizCard';
+import milestonesChoices from '../data/milestones_choices.json';
 
 export default function MilestonesView({ milestones }) {
   const [selectedAge, setSelectedAge] = useState(milestones[0]?.age || '');
+  const [mode, setMode] = useState('guide'); // 'guide' | 'quiz'
   const activeMilestone = milestones.find(m => m.age === selectedAge) || milestones[0];
 
   return (
@@ -48,6 +51,42 @@ export default function MilestonesView({ milestones }) {
         </div>
       </div>
 
+      {/* Mode Switcher: Guía por Edades vs Practicar Choices */}
+      <div className="flex flex-wrap items-center gap-2">
+        <button
+          onClick={() => setMode('guide')}
+          className="flex items-center space-x-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all"
+          style={
+            mode === 'guide'
+              ? { backgroundColor: 'var(--ink)', color: '#fffdfa', borderColor: 'var(--ink)' }
+              : { backgroundColor: 'var(--surface)', color: 'var(--ink-soft)', borderColor: 'var(--line)' }
+          }
+        >
+          <BookOpen className="w-4 h-4" />
+          <span>Guía por Edades</span>
+        </button>
+        <button
+          onClick={() => setMode('quiz')}
+          className="flex items-center space-x-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all"
+          style={
+            mode === 'quiz'
+              ? { backgroundColor: 'var(--clay)', color: '#fffdfa', borderColor: 'var(--clay)', boxShadow: 'var(--shadow-sm)' }
+              : { backgroundColor: 'var(--surface)', color: 'var(--ink-soft)', borderColor: 'var(--line)' }
+          }
+        >
+          <CheckCircle2 className="w-4 h-4" />
+          <span>Practicar Choices ({milestonesChoices.length})</span>
+        </button>
+      </div>
+
+      {mode === 'quiz' ? (
+        <InlineQuizCard
+          questions={milestonesChoices}
+          title="Práctica de Neurodesarrollo por Edades"
+          storageKey="iar_neuro_answers"
+        />
+      ) : (
+        <>
       {/* Age Selector Tabs */}
       <div className="flex items-center space-x-2 overflow-x-auto pb-2">
         {milestones.map(m => {
@@ -162,6 +201,8 @@ export default function MilestonesView({ milestones }) {
           </div>
         </div>
       </div>
+        </>
+      )}
     </div>
   );
 }

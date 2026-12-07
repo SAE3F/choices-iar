@@ -1,0 +1,263 @@
+[
+  {
+    "id": "neuro_1",
+    "tag": "1 a 2 meses",
+    "prompt": "Lactante de 2 meses sano en control de salud. ¿Qué pautas madurativas esperás encontrar a esta edad? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Sedestación independiente sin apoyo"},
+      {"id": "B", "text": "Sonrisa social al rostro humano"},
+      {"id": "C", "text": "Fija la mirada, sigue objetos y vocaliza sonidos guturales (agú)"},
+      {"id": "D", "text": "Pasa objetos de una mano a la otra"},
+      {"id": "E", "text": "Dice mamá y papá con significado específico"}
+    ],
+    "correct_answers": ["B", "C"],
+    "is_multiple": true,
+    "explanation": "Entre 1 y 2 meses aparecen la sonrisa social (6-8 semanas), el seguimiento visual a corta distancia y los sonidos guturales (agú)."
+  },
+  {
+    "id": "neuro_2",
+    "tag": "3 a 4 meses",
+    "prompt": "Concurre a control un bebé de 4 meses de vida. ¿Cuáles de las siguientes conductas son esperables para su edad? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Sostén cefálico firme y apoyo en antebrazos en decúbito prono"},
+      {"id": "B", "text": "Pinza digital fina con pulgar e índice"},
+      {"id": "C", "text": "Junta las manos en la línea media, ríe a carcajadas y gira hacia la voz"},
+      {"id": "D", "text": "Se para solo apoyado en muebles"},
+      {"id": "E", "text": "Angustia marcada ante extraños"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "A los 3-4 meses logra sostén cefálico firme, junta las manos en la línea media, ríe a carcajadas y orienta la cabeza hacia la fuente sonora."
+  },
+  {
+    "id": "neuro_3",
+    "tag": "3 a 4 meses (Alarma)",
+    "prompt": "¿Cuál de los siguientes hallazgos en un lactante de 4 meses constituye una PAUTA DE ALARMA neurológica?",
+    "options": [
+      {"id": "A", "text": "No realiza pinza digital fina"},
+      {"id": "B", "text": "Ausencia de sostén cefálico y manos permanentemente en puño cerrado"},
+      {"id": "C", "text": "No se sienta sin apoyo"},
+      {"id": "D", "text": "No pronuncia bisílabos con significado"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "A los 4 meses la falta de sostén cefálico o la persistencia de puños cerrados de forma permanente son pautas claras de alarma."
+  },
+  {
+    "id": "neuro_4",
+    "tag": "6 meses",
+    "prompt": "Lactante de 6 meses en control pediátrico. ¿Qué hitos madurativos esperás observar a esta edad? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Camina tomado de una mano"},
+      {"id": "B", "text": "Se sienta con apoyo momentáneo (posición trípode) y rola en ambas direcciones"},
+      {"id": "C", "text": "Arma torres de 3 cubos"},
+      {"id": "D", "text": "Pasa objetos de una mano a la otra y balbucea cadenas de consonantes (da-da, ma-ma sin significado)"},
+      {"id": "E", "text": "Controla esfínteres diurnos"}
+    ],
+    "correct_answers": ["B", "D"],
+    "is_multiple": true,
+    "explanation": "A los 6 meses se sienta con apoyo/trípode, rola, transfiere objetos entre manos y balbucea sílabas sin significado específico."
+  },
+  {
+    "id": "neuro_5",
+    "tag": "9 meses",
+    "prompt": "En la evaluación de un niño de 9 meses sano, ¿qué pautas esperás encontrar? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Usa frases de 2 palabras"},
+      {"id": "B", "text": "Sedestación independiente sin apoyo y puede gatear"},
+      {"id": "C", "text": "Copia un círculo con crayón"},
+      {"id": "D", "text": "Pinza digital inferior/radial, entiende el 'NO' y presenta angustia ante extraños"},
+      {"id": "E", "text": "Salta en dos pies"}
+    ],
+    "correct_answers": ["B", "D"],
+    "is_multiple": true,
+    "explanation": "A los 9 meses se sienta solo con estabilidad, desarrolla pinza inferior, comprende el 'NO' y muestra la clásica angustia del 8°-9° mes ante extraños."
+  },
+  {
+    "id": "neuro_6",
+    "tag": "9 meses (Alarma)",
+    "prompt": "Un lactante de 9 meses no logra mantenerse sentado sin apoyo y presenta asimetría en la prensión de objetos. ¿Cómo clasificás su desarrollo motor?",
+    "options": [
+      {"id": "A", "text": "Desarrollo motor normal para la edad"},
+      {"id": "B", "text": "Desarrollo motor avanzado"},
+      {"id": "C", "text": "Retraso motor con pauta de alarma neurológica (requiere estudio/derivación)"},
+      {"id": "D", "text": "Retraso exclusivo del lenguaje"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "A los 9 meses la sedestación sin apoyo ya debe estar adquirida; su ausencia y cualquier asimetría motora son pautas de alarma."
+  },
+  {
+    "id": "neuro_7",
+    "tag": "12 meses (1 año)",
+    "prompt": "Un niño cumple 12 meses. ¿Cuáles son los hitos esperables al año de vida? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Corre con soltura y patea una pelota"},
+      {"id": "B", "text": "Pinza digital fina madura y señala con el dedo índice"},
+      {"id": "C", "text": "Dice primeras palabras con significado ('mamá'/'papá') y saluda con la mano ('chau')"},
+      {"id": "D", "text": "Construye torres de 6 cubos"},
+      {"id": "E", "text": "Dice oraciones de 3 palabras"}
+    ],
+    "correct_answers": ["B", "C"],
+    "is_multiple": true,
+    "explanation": "Al año de vida logra pinza fina madura, señala con el índice, se para apoyado o da primeros pasos, dice mamá/papá con significado y saluda ('chau')."
+  },
+  {
+    "id": "neuro_8",
+    "tag": "15 a 18 meses",
+    "prompt": "Control de un niño de 18 meses sano. ¿Qué habilidades esperás encontrar? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Pedalea un triciclo"},
+      {"id": "B", "text": "Camina solo con soltura y sube escaleras tomado de la mano"},
+      {"id": "C", "text": "Copia una cruz en papel"},
+      {"id": "D", "text": "Arma torre de 2 a 3 cubos, garabatea y dice entre 4 y 10 palabras"},
+      {"id": "E", "text": "Se viste completamente solo"}
+    ],
+    "correct_answers": ["B", "D"],
+    "is_multiple": true,
+    "explanation": "A los 15-18 meses camina solo, arma torres de 2-3 cubos, garabatea, dice 4-10 palabras y señala partes de su cuerpo."
+  },
+  {
+    "id": "neuro_9",
+    "tag": "18 meses (Alarma)",
+    "prompt": "¿Cuál de las siguientes situaciones a los 18 meses indica un retraso que requiere evaluación inmediata?",
+    "options": [
+      {"id": "A", "text": "No pedalea en triciclo"},
+      {"id": "B", "text": "No arma frases de 4 palabras"},
+      {"id": "C", "text": "No camina solo y dice menos de 3 palabras"},
+      {"id": "D", "text": "No controla esfínteres nocturnos"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "No caminar a los 18 meses ni emitir al menos 3-4 palabras con significado son banderas rojas clásicas."
+  },
+  {
+    "id": "neuro_10",
+    "tag": "2 años (24 meses)",
+    "prompt": "Niño de 2 años en control. ¿Qué pautas son esperables a los 24 meses? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Salta en un solo pie"},
+      {"id": "B", "text": "Corre bien, patea una pelota y salta en dos pies"},
+      {"id": "C", "text": "Usa frases de 2 palabras ('quiero agua') y arma torre de 6 cubos"},
+      {"id": "D", "text": "Dibuja una persona de 6 partes"},
+      {"id": "E", "text": "Copia un triángulo"}
+    ],
+    "correct_answers": ["B", "C"],
+    "is_multiple": true,
+    "explanation": "A los 2 años corre, patea pelota, salta en 2 pies, arma torres de 6 cubos y combina frases de 2 palabras (vocabulario >50 palabras)."
+  },
+  {
+    "id": "neuro_11",
+    "tag": "2 años (Caso IAR)",
+    "prompt": "Un niño de 2 años corre y patea la pelota, arma torre de 6 cubos, juega en paralelo junto a otros niños, pero solo emite sonidos vocálicos sin palabras ni frases. ¿Cómo clasificás su desarrollo?",
+    "options": [
+      {"id": "A", "text": "Habilidades motoras normales, del lenguaje normales y sociales normales"},
+      {"id": "B", "text": "Habilidades motoras tardías, del lenguaje normales y sociales normales"},
+      {"id": "C", "text": "Habilidades motoras normales, del lenguaje tardías y sociales normales"},
+      {"id": "D", "text": "Habilidades motoras avanzadas, del lenguaje tardías y sociales tardías"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "Motor grueso/fino (corre, patea, 6 cubos) y social (juego paralelo) son acordes a 2 años; no decir palabras ni frases de 2 palabras a los 2 años es lenguaje tardío."
+  },
+  {
+    "id": "neuro_12",
+    "tag": "3 años",
+    "prompt": "En un niño de 3 años sano, ¿qué pautas madurativas esperás encontrar? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Sube escaleras alternando pies y pedalea en triciclo"},
+      {"id": "B", "text": "Copia un triángulo y se ata los cordones"},
+      {"id": "C", "text": "Dice su nombre y edad, arma oraciones de 3+ palabras y copia un círculo"},
+      {"id": "D", "text": "Recién logra el sostén cefálico"},
+      {"id": "E", "text": "Presenta angustia del octavo mes"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "A los 3 años sube escaleras alternando pies, pedalea triciclo, copia un círculo, dice su nombre/edad/sexo y usa oraciones de ≥3 palabras."
+  },
+  {
+    "id": "neuro_13",
+    "tag": "4 a 5 años",
+    "prompt": "Niño de 4 años en control preescolar. ¿Qué habilidades corresponden a la etapa de 4 a 5 años? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Salta en un solo pie con destreza y atrapa una pelota que rebota"},
+      {"id": "B", "text": "Recién logra pasar objetos de una mano a la otra"},
+      {"id": "C", "text": "Copia una cruz (4 años) / triángulo (5 años) y se viste solo"},
+      {"id": "D", "text": "Solo arma torres de 2 cubos"},
+      {"id": "E", "text": "No comprende órdenes simples"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "Entre los 4 y 5 años salta en un pie, copia una cruz (4a) y un triángulo (5a), dibuja figura humana de 3-6 partes y se viste solo."
+  },
+  {
+    "id": "neuro_14",
+    "tag": "Grafomotricidad",
+    "prompt": "¿A qué edad esperás que un niño pueda copiar por primera vez un CÍRCULO de forma reconocible?",
+    "options": [
+      {"id": "A", "text": "18 meses"},
+      {"id": "B", "text": "2 años"},
+      {"id": "C", "text": "3 años"},
+      {"id": "D", "text": "5 años"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "Regla mnemotécnica clásica de figuras: línea vertical (2 años), círculo (3 años), cruz (4 años), triángulo (5 años)."
+  },
+  {
+    "id": "neuro_15",
+    "tag": "Caso IAR 12 meses",
+    "prompt": "Lactante de 12 meses que todavía no logra sentarse sin apoyo, no señala con el dedo ni pronuncia ninguna palabra, aunque sonríe a su madre. ¿Cómo clasificás sus áreas?",
+    "options": [
+      {"id": "A", "text": "Motor normal, lenguaje normal, social normal"},
+      {"id": "B", "text": "Motor tardío, lenguaje tardío, social normal/acorde"},
+      {"id": "C", "text": "Motor avanzado, lenguaje tardío, social tardío"},
+      {"id": "D", "text": "Motor normal, lenguaje tardío, social tardío"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "No sentarse sin apoyo al año es motor tardío (debió lograrlo a los 9 meses); no señalar ni decir palabras al año es lenguaje tardío."
+  },
+  {
+    "id": "neuro_16",
+    "tag": "Caso IAR 6 meses",
+    "prompt": "Un lactante de 6 meses sostiene la cabeza firme, se sienta con apoyo en trípode, pasa juguetes de una mano a otra, responde a su nombre y reconoce caras familiares. ¿Cómo clasificás su desarrollo?",
+    "options": [
+      {"id": "A", "text": "Habilidades motoras normales, del lenguaje normales y sociales normales"},
+      {"id": "B", "text": "Habilidades motoras tardías, del lenguaje normales y sociales normales"},
+      {"id": "C", "text": "Habilidades motoras normales, del lenguaje tardías y sociales tardías"},
+      {"id": "D", "text": "Habilidades motoras avanzadas, del lenguaje normales y sociales normales"}
+    ],
+    "correct_answers": ["A"],
+    "is_multiple": false,
+    "explanation": "Cumple exactamente todas las pautas esperadas para los 6 meses en las 3 áreas."
+  },
+  {
+    "id": "neuro_17",
+    "tag": "Lenguaje (2 años)",
+    "prompt": "¿Cuál es la pauta mínima de lenguaje expresivo esperable en un niño de 2 años?",
+    "options": [
+      {"id": "A", "text": "Solo balbuceo con consonantes"},
+      {"id": "B", "text": "Al menos 2 palabras sueltas"},
+      {"id": "C", "text": "Frases de 2 palabras y vocabulario de 50 o más palabras"},
+      {"id": "D", "text": "Relatar historias completas con tiempos verbales"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "A los 24 meses debe combinar frases de 2 palabras ('quiero agua') y manejar un vocabulario de 50+ palabras."
+  },
+  {
+    "id": "neuro_18",
+    "tag": "Juego social",
+    "prompt": "¿En qué edad es típico observar el 'juego en paralelo' (juega al lado de otros niños pero sin interactuar en un juego compartido)?",
+    "options": [
+      {"id": "A", "text": "6 meses"},
+      {"id": "B", "text": "2 años"},
+      {"id": "C", "text": "4 años"},
+      {"id": "D", "text": "6 años"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "El juego en paralelo es característico de los 2 años; a los 3 años comienza el juego asociativo/cooperativo y a los 4-5 los juegos reglados."
+  }
+]

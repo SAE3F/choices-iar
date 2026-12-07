@@ -1,0 +1,260 @@
+[
+  {
+    "id": "lab_1",
+    "tag": "Serie Roja",
+    "prompt": "¿Cuál es el rango normal del Volumen Corpuscular Medio (VCM) en adultos para clasificar una anemia como normocítica?",
+    "options": [
+      {"id": "A", "text": "60 - 75 fL"},
+      {"id": "B", "text": "80 - 100 fL"},
+      {"id": "C", "text": "105 - 120 fL"},
+      {"id": "D", "text": "45 - 65 fL"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "VCM normal: 80 - 100 fL. <80 fL = microcítica (ferropenia, talasemia); >100 fL = macrocítica (déficit de B12 o ácido fólico, alcohol)."
+  },
+  {
+    "id": "lab_2",
+    "tag": "Serie Roja",
+    "prompt": "Según criterios de la OMS, ¿a partir de qué valores de Hemoglobina se define ANEMIA? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Varones adultos: Hb < 13 g/dL"},
+      {"id": "B", "text": "Varones adultos: Hb < 15 g/dL"},
+      {"id": "C", "text": "Embarazadas (1° y 3° trimestre): Hb < 11 g/dL"},
+      {"id": "D", "text": "Mujeres no embarazadas: Hb < 14 g/dL"},
+      {"id": "E", "text": "Reticulocitos > 5%"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "OMS: anemia en varones < 13 g/dL, mujeres no gestantes < 12 g/dL, embarazadas < 11 g/dL (1° y 3° trim) o < 10,5 g/dL (2° trim)."
+  },
+  {
+    "id": "lab_3",
+    "tag": "Serie Blanca y Plaquetas",
+    "prompt": "¿Cuál es el rango normal de Plaquetas en sangre periférica?",
+    "options": [
+      {"id": "A", "text": "50.000 - 120.000 /mm³"},
+      {"id": "B", "text": "150.000 - 450.000 /mm³"},
+      {"id": "C", "text": "500.000 - 900.000 /mm³"},
+      {"id": "D", "text": "4.000 - 10.000 /mm³"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "Plaquetas normales: 150.000 - 450.000 /mm³. Valores <150.000 definen trombocitopenia."
+  },
+  {
+    "id": "lab_4",
+    "tag": "Serie Blanca",
+    "prompt": "¿Cuál es el recuento normal de Glóbulos Blancos Totales y Neutrófilos segmentados?",
+    "options": [
+      {"id": "A", "text": "Blancos 1.500 - 3.000 /mm³ y Neutrófilos 10% - 20%"},
+      {"id": "B", "text": "Blancos 4.000 - 10.000 /mm³ y Neutrófilos 55% - 70%"},
+      {"id": "C", "text": "Blancos 12.000 - 20.000 /mm³ y Neutrófilos 85% - 95%"},
+      {"id": "D", "text": "Blancos 150.000 - 450.000 /mm³ y Neutrófilos 20% - 40%"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "Glóbulos blancos normales: 4.000 - 10.000 /mm³; neutrófilos segmentados 55% - 70%; linfocitos 20% - 40%; eosinófilos 1% - 4%."
+  },
+  {
+    "id": "lab_5",
+    "tag": "Medio Interno",
+    "prompt": "¿Cuáles son los valores normales de Sodio (Na+) y Potasio (K+) séricos? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Sodio: 120 - 130 mEq/L"},
+      {"id": "B", "text": "Sodio: 135 - 145 mEq/L"},
+      {"id": "C", "text": "Potasio: 2.0 - 3.2 mEq/L"},
+      {"id": "D", "text": "Potasio: 3.5 - 5.0 mEq/L"},
+      {"id": "E", "text": "Potasio: 5.5 - 7.0 mEq/L"}
+    ],
+    "correct_answers": ["B", "D"],
+    "is_multiple": true,
+    "explanation": "Valores clave de guardia: Na+ normal 135 - 145 mEq/L y K+ normal 3.5 - 5.0 mEq/L."
+  },
+  {
+    "id": "lab_6",
+    "tag": "Medio Interno",
+    "prompt": "¿Cuál es la fórmula y el valor normal del Anion Gap sérico?",
+    "options": [
+      {"id": "A", "text": "Na - (Cl + HCO3) | Normal: 8 - 12 mEq/L"},
+      {"id": "B", "text": "K - (Cl + HCO3) | Normal: 20 - 30 mEq/L"},
+      {"id": "C", "text": "Na + Cl - HCO3 | Normal: 1 - 4 mEq/L"},
+      {"id": "D", "text": "(Na + K) / Cl | Normal: 15 - 25 mEq/L"}
+    ],
+    "correct_answers": ["A"],
+    "is_multiple": false,
+    "explanation": "Anion Gap = Na+ - (Cl- + HCO3-), valor normal 8 - 12 mEq/L. Aumenta en CAD, acidosis láctica, uremia e intoxicaciones."
+  },
+  {
+    "id": "lab_7",
+    "tag": "Medio Interno",
+    "prompt": "¿Cuál es el rango normal de Calcio sérico total y de Magnesio sérico?",
+    "options": [
+      {"id": "A", "text": "Calcio 5.0 - 7.0 mg/dL y Magnesio 0.5 - 1.0 mg/dL"},
+      {"id": "B", "text": "Calcio 8.5 - 10.5 mg/dL y Magnesio 1.7 - 2.4 mg/dL"},
+      {"id": "C", "text": "Calcio 11.5 - 14.0 mg/dL y Magnesio 3.5 - 5.0 mg/dL"},
+      {"id": "D", "text": "Calcio 135 - 145 mg/dL y Magnesio 8 - 12 mg/dL"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "Calcio total normal: 8.5 - 10.5 mg/dL (corregir siempre por albúmina); Magnesio normal: 1.7 - 2.4 mg/dL."
+  },
+  {
+    "id": "lab_8",
+    "tag": "Función Renal",
+    "prompt": "¿Cuáles son los valores normales de Creatinina sérica y Urea en adultos?",
+    "options": [
+      {"id": "A", "text": "Creatinina 2.0 - 3.5 mg/dL y Urea 60 - 100 mg/dL"},
+      {"id": "B", "text": "Creatinina 0.5 - 1.2 mg/dL y Urea 20 - 40 mg/dL"},
+      {"id": "C", "text": "Creatinina 0.1 - 0.3 mg/dL y Urea 5 - 10 mg/dL"},
+      {"id": "D", "text": "Creatinina 4.0 - 6.0 mg/dL y Urea 120 - 180 mg/dL"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "Creatinina normal: 0.7 - 1.2 mg/dL (hombres) y 0.5 - 1.0 mg/dL (mujeres). Urea normal: 20 - 40 mg/dL."
+  },
+  {
+    "id": "lab_9",
+    "tag": "Metabolismo",
+    "prompt": "¿Qué valores confirman el diagnóstico de DIABETES MELLITUS? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Glucemia en ayunas >= 126 mg/dL en 2 determinaciones"},
+      {"id": "B", "text": "Glucemia en ayunas de 105 mg/dL"},
+      {"id": "C", "text": "HbA1c >= 6.5%"},
+      {"id": "D", "text": "HbA1c de 5.9%"},
+      {"id": "E", "text": "Glucemia postprandial de 150 mg/dL"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "Criterios diagnósticos de DBT: glucemia ayunas >= 126 mg/dL, PTOG 2h >= 200 mg/dL, HbA1c >= 6.5% o glucemia al azar >= 200 mg/dL con síntomas."
+  },
+  {
+    "id": "lab_10",
+    "tag": "Hepatograma",
+    "prompt": "¿Cuál es el rango normal de las transaminasas TGO (AST) y TGP (ALT) en adultos?",
+    "options": [
+      {"id": "A", "text": "1 - 5 UI/L"},
+      {"id": "B", "text": "10 - 40 UI/L"},
+      {"id": "C", "text": "80 - 150 UI/L"},
+      {"id": "D", "text": "200 - 400 UI/L"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "Tanto AST (TGO) como ALT (TGP) tienen un valor normal de 10 - 40 UI/L. Valores >1000 UI/L sugieren hepatitis viral aguda, isquémica o tóxica."
+  },
+  {
+    "id": "lab_11",
+    "tag": "Hepatograma",
+    "prompt": "¿Cuál es el valor normal de Bilirrubina Total / Directa y de Fosfatasa Alcalina (FAL) en adultos? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Bilirrubina Total < 1.0 - 1.2 mg/dL y Directa < 0.3 mg/dL"},
+      {"id": "B", "text": "Bilirrubina Total 3.0 - 5.0 mg/dL"},
+      {"id": "C", "text": "FAL normal en adultos: 40 - 130 UI/L"},
+      {"id": "D", "text": "FAL normal en adultos: 300 - 500 UI/L"},
+      {"id": "E", "text": "GGT normal: 150 - 300 UI/L"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "Bilirrubina total <1.0-1.2 mg/dL (directa <0.3 mg/dL; ictericia visible >2-2.5 mg/dL). FAL normal en adultos: 40 - 130 UI/L."
+  },
+  {
+    "id": "lab_12",
+    "tag": "Coagulograma",
+    "prompt": "¿Cuál es el valor normal del Tiempo de Protrombina (TP) en porcentaje y del RIN sin anticoagulación?",
+    "options": [
+      {"id": "A", "text": "TP 30% - 50% / RIN 2.0 - 3.0"},
+      {"id": "B", "text": "TP 70% - 100% / RIN 0.8 - 1.2"},
+      {"id": "C", "text": "TP 10% - 25% / RIN 3.5 - 4.5"},
+      {"id": "D", "text": "TP > 150% / RIN < 0.4"}
+    ],
+    "correct_answers": ["B"],
+    "is_multiple": false,
+    "explanation": "TP normal: 70% - 100% y RIN: 0.8 - 1.2. Es el marcador más sensible de síntesis hepática aguda."
+  },
+  {
+    "id": "lab_13",
+    "tag": "Líquido Ascítico",
+    "prompt": "¿Qué punto de corte del Gradiente Albúmina Suero-Ascitis (GASA) indica que la ascitis es secundaria a HIPERTENSIÓN PORTAL (ej. cirrosis, IC)?",
+    "options": [
+      {"id": "A", "text": "GASA < 0.5 g/dL"},
+      {"id": "B", "text": "GASA < 1.1 g/dL"},
+      {"id": "C", "text": "GASA >= 1.1 g/dL"},
+      {"id": "D", "text": "GASA exactamente 0 g/dL"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "GASA >= 1.1 g/dL indica hipertensión portal (cirrosis, IC, Budd-Chiari). GASA < 1.1 g/dL indica causa no portal (carcinomatosis, TBC peritoneal)."
+  },
+  {
+    "id": "lab_14",
+    "tag": "Líquido Ascítico (PBE)",
+    "prompt": "¿Qué recuento de polimorfonucleares (PMN) en líquido ascítico confirma el diagnóstico de Peritonitis Bacteriana Espontánea (PBE)?",
+    "options": [
+      {"id": "A", "text": ">= 50 PMN/mm³"},
+      {"id": "B", "text": ">= 100 PMN/mm³"},
+      {"id": "C", "text": ">= 250 PMN/mm³"},
+      {"id": "D", "text": ">= 1.000 PMN/mm³"}
+    ],
+    "correct_answers": ["C"],
+    "is_multiple": false,
+    "explanation": "El diagnóstico de PBE se realiza con >= 250 neutrófilos (PMN)/mm³ en líquido ascítico, independientemente del resultado del cultivo."
+  },
+  {
+    "id": "lab_15",
+    "tag": "Líquido Pleural",
+    "prompt": "Según los Criterios de Light, ¿cuáles de los siguientes hallazgos definen un EXUDADO pleural? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Relación proteínas líquido pleural / suero > 0.5"},
+      {"id": "B", "text": "Relación proteínas líquido pleural / suero < 0.2"},
+      {"id": "C", "text": "Relación LDH líquido pleural / suero > 0.6"},
+      {"id": "D", "text": "Relación LDH líquido pleural / suero < 0.4"},
+      {"id": "E", "text": "GASA >= 1.1 g/dL"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "Light (exudado si cumple al menos 1): Prot LP/suero > 0.5, LDH LP/suero > 0.6, o LDH LP > 2/3 del límite superior normal sérico."
+  },
+  {
+    "id": "lab_16",
+    "tag": "LCR",
+    "prompt": "¿Cuáles son las características de un Líquido Cefalorraquídeo (LCR) NORMAL? (Marque 2 opciones)",
+    "options": [
+      {"id": "A", "text": "Aspecto cristal de roca (límpido)"},
+      {"id": "B", "text": "Más de 1.000 PMN/mm³"},
+      {"id": "C", "text": "Células < 5 /mm³"},
+      {"id": "D", "text": "Glucorraquia < 20% de la glucemia"},
+      {"id": "E", "text": "Proteínas > 200 mg/dL"}
+    ],
+    "correct_answers": ["A", "C"],
+    "is_multiple": true,
+    "explanation": "LCR normal: cristal de roca, <5 células/mm³, glucorraquia >50-60% de la glucemia y proteínas 15-45 mg/dL."
+  },
+  {
+    "id": "lab_17",
+    "tag": "Medio Interno",
+    "prompt": "¿Cuál es el rango normal de Cloro sérico (Cl-) y de Fósforo sérico?",
+    "options": [
+      {"id": "A", "text": "Cloro 98 - 106 mEq/L y Fósforo 2.5 - 4.5 mg/dL"},
+      {"id": "B", "text": "Cloro 70 - 85 mEq/L y Fósforo 8.5 - 10.5 mg/dL"},
+      {"id": "C", "text": "Cloro 135 - 145 mEq/L y Fósforo 10 - 20 mg/dL"},
+      {"id": "D", "text": "Cloro 20 - 40 mEq/L y Fósforo 0.5 - 1.0 mg/dL"}
+    ],
+    "correct_answers": ["A"],
+    "is_multiple": false,
+    "explanation": "Cloro normal: 98 - 106 mEq/L; Fósforo normal: 2.5 - 4.5 mg/dL."
+  },
+  {
+    "id": "lab_18",
+    "tag": "Serie Roja",
+    "prompt": "¿Cuál es el porcentaje normal de Reticulocitos en sangre periférica?",
+    "options": [
+      {"id": "A", "text": "0.5% - 2.0%"},
+      {"id": "B", "text": "5% - 10%"},
+      {"id": "C", "text": "15% - 25%"},
+      {"id": "D", "text": "35% - 45%"}
+    ],
+    "correct_answers": ["A"],
+    "is_multiple": false,
+    "explanation": "Reticulocitos normales: 0.5% - 2.0%. Valores >2% (o IPR >2) indican anemia regenerativa (hemólisis o sangrado)."
+  }
+]

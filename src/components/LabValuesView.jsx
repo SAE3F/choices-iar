@@ -1,8 +1,11 @@
 import React, { useState } from 'react';
-import { Activity } from 'lucide-react';
+import { Activity, CheckCircle2, Table } from 'lucide-react';
+import InlineQuizCard from './InlineQuizCard';
+import labChoices from '../data/lab_choices.json';
 
 export default function LabValuesView({ labValues }) {
   const [search, setSearch] = useState('');
+  const [mode, setMode] = useState('table'); // 'table' | 'quiz'
 
   const filteredValues = labValues.map(group => {
     const items = group.items.filter(item => {
@@ -51,6 +54,42 @@ export default function LabValuesView({ labValues }) {
         </div>
       </div>
 
+      {/* Mode Switcher: Tabla vs Practicar Choices */}
+      <div className="flex flex-wrap items-center gap-2">
+        <button
+          onClick={() => setMode('table')}
+          className="flex items-center space-x-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all"
+          style={
+            mode === 'table'
+              ? { backgroundColor: 'var(--ink)', color: '#fffdfa', borderColor: 'var(--ink)' }
+              : { backgroundColor: 'var(--surface)', color: 'var(--ink-soft)', borderColor: 'var(--line)' }
+          }
+        >
+          <Table className="w-4 h-4" />
+          <span>Tabla de Referencia</span>
+        </button>
+        <button
+          onClick={() => setMode('quiz')}
+          className="flex items-center space-x-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all"
+          style={
+            mode === 'quiz'
+              ? { backgroundColor: 'var(--clay)', color: '#fffdfa', borderColor: 'var(--clay)', boxShadow: 'var(--shadow-sm)' }
+              : { backgroundColor: 'var(--surface)', color: 'var(--ink-soft)', borderColor: 'var(--line)' }
+          }
+        >
+          <CheckCircle2 className="w-4 h-4" />
+          <span>Practicar Choices ({labChoices.length})</span>
+        </button>
+      </div>
+
+      {mode === 'quiz' ? (
+        <InlineQuizCard
+          questions={labChoices}
+          title="Práctica de Valores Normales de Laboratorio"
+          storageKey="iar_lab_answers"
+        />
+      ) : (
+        <>
       {/* Tables by System */}
       <div className="space-y-6">
         {filteredValues.map((group, idx) => (
@@ -96,6 +135,8 @@ export default function LabValuesView({ labValues }) {
           </div>
         ))}
       </div>
+        </>
+      )}
     </div>
   );
 }
