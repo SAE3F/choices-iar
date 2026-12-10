@@ -12,7 +12,7 @@ const AREA_STYLES = {
   'Clínica Médica': { backgroundColor: 'var(--dc-tint)', color: 'var(--dc)' },
   'Cirugía': { backgroundColor: 'var(--clay-tint)', color: 'var(--clay-deep)' },
   'Tocoginecología': { backgroundColor: 'var(--plum-tint)', color: 'var(--plum-deep)' },
-  'Pediatría': { backgroundColor: 'var(--ochre-tint)', color: '#7a5a18' },
+  'Pediatría': { backgroundColor: 'var(--ochre-tint)', color: 'var(--ochre-ink)' },
 };
 
 export default function QuizView({ exams, megaQuestions = [], initialArea = 'all' }) {
@@ -674,7 +674,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
         <div
           className="sticky top-[102px] md:top-16 z-30 -mx-6 sm:-mx-8 px-6 sm:px-8 pt-3 pb-3 border-b backdrop-blur-md rounded-t-[20px]"
           style={{
-            backgroundColor: 'rgba(255, 253, 250, 0.96)',
+            backgroundColor: 'var(--sticky-bg)',
             borderColor: 'var(--line)',
           }}
         >
@@ -823,7 +823,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
                   cardStyle = {
                     backgroundColor: 'var(--sage-tint)',
                     borderColor: 'var(--sage-deep)',
-                    color: '#1e3a25',
+                    color: 'var(--sage-ink)',
                     fontWeight: 500,
                   };
                   badgeStyle = {
@@ -835,7 +835,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
                   cardStyle = {
                     backgroundColor: 'var(--clay-tint)',
                     borderColor: 'var(--clay-deep)',
-                    color: '#5a1e09',
+                    color: 'var(--clay-ink)',
                   };
                   badgeStyle = {
                     backgroundColor: 'var(--clay-deep)',
@@ -895,7 +895,7 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
         {currentQ.options?.length > 0 && !isAnswered && (
           <div
             className="sticky bottom-0 z-20 -mx-6 px-6 py-3 mt-5 sm:static sm:mx-0 sm:px-0 sm:py-0 flex justify-end"
-            style={{ background: 'linear-gradient(to top, rgba(255,253,250,1) 70%, rgba(255,253,250,0))' }}
+            style={{ background: 'linear-gradient(to top, rgba(var(--surface-rgb),1) 70%, rgba(var(--surface-rgb),0))' }}
           >
             <button
               onClick={() => submitAnswer()}
@@ -921,10 +921,10 @@ export default function QuizView({ exams, megaQuestions = [], initialArea = 'all
               className="p-4 rounded-2xl flex items-start space-x-3 border"
               style={
                 recordedState?.isCorrect
-                  ? { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage)', color: '#1e3a25' }
+                  ? { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage)', color: 'var(--sage-ink)' }
                   : getAnswerScore(recordedState) > 0
-                    ? { backgroundColor: 'var(--ochre-tint)', borderColor: '#d7b16a', color: '#5c420c' }
-                    : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: '#5a1e09' }
+                    ? { backgroundColor: 'var(--ochre-tint)', borderColor: 'var(--ochre)', color: 'var(--ochre-ink)' }
+                    : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: 'var(--clay-ink)' }
               }
             >
               {recordedState?.isCorrect ? (

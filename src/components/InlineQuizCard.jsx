@@ -182,7 +182,7 @@ export default function InlineQuizCard({ questions, title, storageKey }) {
       {/* Category & multi badge */}
       <div className="flex flex-wrap items-center gap-2">
         {currentQ.tag && (
-          <span className="text-xs font-bold px-2.5 py-0.5 rounded-md" style={{ backgroundColor: 'var(--ochre-tint)', color: '#7a5a18' }}>
+          <span className="text-xs font-bold px-2.5 py-0.5 rounded-md" style={{ backgroundColor: 'var(--ochre-tint)', color: 'var(--ochre-ink)' }}>
             {currentQ.tag}
           </span>
         )}
@@ -210,10 +210,10 @@ export default function InlineQuizCard({ questions, title, storageKey }) {
 
           if (isAnswered) {
             if (isCorrect) {
-              cardStyle = { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage-deep)', color: '#1e3a25', fontWeight: 500 };
+              cardStyle = { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage-deep)', color: 'var(--sage-ink)', fontWeight: 500 };
               badgeStyle = { backgroundColor: 'var(--sage-deep)', borderColor: 'var(--sage-deep)', color: '#fff' };
             } else if (isSelected && !isCorrect) {
-              cardStyle = { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay-deep)', color: '#5a1e09' };
+              cardStyle = { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay-deep)', color: 'var(--clay-ink)' };
               badgeStyle = { backgroundColor: 'var(--clay-deep)', borderColor: 'var(--clay-deep)', color: '#fff' };
             } else {
               cardStyle = { backgroundColor: 'var(--cream)', borderColor: 'var(--line)', color: 'var(--ink-faint)', opacity: 0.65 };
@@ -267,10 +267,10 @@ export default function InlineQuizCard({ questions, title, storageKey }) {
             className="p-4 rounded-2xl flex items-start space-x-3 border"
             style={
               recordedState?.isCorrect
-                ? { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage)', color: '#1e3a25' }
+                ? { backgroundColor: 'var(--sage-tint)', borderColor: 'var(--sage)', color: 'var(--sage-ink)' }
                 : getAnswerScore(recordedState) > 0
-                  ? { backgroundColor: 'var(--ochre-tint)', borderColor: '#d7b16a', color: '#5c420c' }
-                  : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: '#5a1e09' }
+                  ? { backgroundColor: 'var(--ochre-tint)', borderColor: 'var(--ochre)', color: 'var(--ochre-ink)' }
+                  : { backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay)', color: 'var(--clay-ink)' }
             }
           >
             {recordedState?.isCorrect ? (

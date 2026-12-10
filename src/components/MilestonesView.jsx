@@ -138,8 +138,8 @@ export default function MilestonesView({ milestones }) {
               </p>
             </div>
 
-            <div className="p-5 rounded-2xl border space-y-2" style={{ backgroundColor: 'var(--ochre-tint)', borderColor: '#e5cd99' }}>
-              <span className="text-xs font-bold uppercase tracking-wider" style={{ color: '#7a5a18' }}>
+            <div className="p-5 rounded-2xl border space-y-2" style={{ backgroundColor: 'var(--ochre-tint)', borderColor: 'var(--ochre)' }}>
+              <span className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--ochre-ink)' }}>
                 ✍️ Habilidades Motoras Finas
               </span>
               <p className="text-sm leading-relaxed font-medium" style={{ color: 'var(--ink)' }}>
@@ -168,7 +168,7 @@ export default function MilestonesView({ milestones }) {
 
           <div
             className="p-4 rounded-2xl border text-xs sm:text-sm flex items-start space-x-3"
-            style={{ backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay-tint-2)', color: '#5a1e09' }}
+            style={{ backgroundColor: 'var(--clay-tint)', borderColor: 'var(--clay-tint-2)', color: 'var(--clay-ink)' }}
           >
             <AlertTriangle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--clay-deep)' }} />
             <div>

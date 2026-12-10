@@ -34,6 +34,22 @@ try {
 export default function App() {
   const [activeTab, setActiveTab] = useState('quiz');
   const [targetQuizArea, setTargetQuizArea] = useState('all');
+  const [darkMode, setDarkMode] = useState(() => {
+    try {
+      const saved = localStorage.getItem('iar_theme');
+      if (saved) return saved === 'dark';
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    } catch {
+      return false;
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', darkMode);
+    try {
+      localStorage.setItem('iar_theme', darkMode ? 'dark' : 'light');
+    } catch {}
+  }, [darkMode]);
 
   const getStatsFromStorage = () => {
     try {
@@ -98,6 +114,8 @@ export default function App() {
         setActiveTab={setActiveTab}
         stats={stats}
         onResetStats={handleResetStats}
+        darkMode={darkMode}
+        onToggleDarkMode={() => setDarkMode(v => !v)}
       />
 
       <main className="flex-1 pb-16">

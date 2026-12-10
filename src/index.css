@@ -4,6 +4,9 @@
   --cream: #fff9f1;
   --cream-2: #faf2e8;
   --surface: #fffdfa;
+  --surface-rgb: 255, 253, 250;
+  --nav-bg: rgba(255, 249, 241, 0.94);
+  --sticky-bg: rgba(255, 253, 250, 0.96);
   --ink: #2f241c;
   --ink-soft: #5f524a;
   --ink-faint: #776c64;
@@ -13,11 +16,14 @@
   --clay-deep: #a0421d;
   --clay-tint: #ffe1d1;
   --clay-tint-2: #faccb6;
+  --clay-ink: #5a1e09;
   --sage: #729f7b;
   --sage-deep: #436f4f;
   --sage-tint: #dbeede;
+  --sage-ink: #1e3a25;
   --ochre: #d7b16a;
   --ochre-tint: #f7e6c3;
+  --ochre-ink: #7a5a18;
   --plum: #a3689e;
   --plum-deep: #834c81;
   --plum-tint: #f8e4f6;
@@ -29,6 +35,40 @@
   --font-hand: "Caveat", cursive;
   --shadow-sm: 0 1px 2px #5444380f, 0 2px 8px #5444380d;
   --shadow-md: 0 4px 14px #54443814, 0 1px 3px #5444380f;
+}
+
+html.dark {
+  --cream: #151311;
+  --cream-2: #211d1a;
+  --surface: #1e1b18;
+  --surface-rgb: 30, 27, 24;
+  --nav-bg: rgba(21, 19, 17, 0.94);
+  --sticky-bg: rgba(30, 27, 24, 0.96);
+  --ink: #f3ece4;
+  --ink-soft: #c7bdb3;
+  --ink-faint: #988d83;
+  --line: #342e29;
+  --line-strong: #473f38;
+  --clay: #d46b3f;
+  --clay-deep: #f29a74;
+  --clay-tint: rgba(212, 107, 63, 0.22);
+  --clay-tint-2: rgba(212, 107, 63, 0.36);
+  --clay-ink: #ffd9c7;
+  --sage: #6ba377;
+  --sage-deep: #87c794;
+  --sage-tint: rgba(107, 163, 119, 0.22);
+  --sage-ink: #ccead2;
+  --ochre: #e0ba72;
+  --ochre-tint: rgba(224, 186, 114, 0.2);
+  --ochre-ink: #f5dc9f;
+  --plum: #b97cb4;
+  --plum-deep: #e2b5de;
+  --plum-tint: rgba(185, 124, 180, 0.2);
+  --dc: #6ea0d1;
+  --dc-tint: rgba(110, 160, 209, 0.2);
+  --dc-line: rgba(110, 160, 209, 0.35);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 @layer base {

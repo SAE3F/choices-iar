@@ -7,7 +7,7 @@ const AREA_STYLES = {
   'Clínica Médica': { backgroundColor: 'var(--dc-tint)', color: 'var(--dc)' },
   'Cirugía': { backgroundColor: 'var(--clay-tint)', color: 'var(--clay-deep)' },
   'Tocoginecología': { backgroundColor: 'var(--plum-tint)', color: 'var(--plum-deep)' },
-  'Pediatría': { backgroundColor: 'var(--ochre-tint)', color: '#7a5a18' },
+  'Pediatría': { backgroundColor: 'var(--ochre-tint)', color: 'var(--ochre-ink)' },
 };
 
 export default function TheoryView({ theory, onGoToQuizArea }) {

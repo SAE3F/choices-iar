@@ -1,7 +1,7 @@
 import React from 'react';
-import { BookOpen, CheckCircle2, Activity, Brain, Stethoscope, RefreshCw } from 'lucide-react';
+import { BookOpen, CheckCircle2, Activity, Brain, Stethoscope, RefreshCw, Moon, Sun } from 'lucide-react';
 
-export default function Navbar({ activeTab, setActiveTab, stats, onResetStats }) {
+export default function Navbar({ activeTab, setActiveTab, stats, onResetStats, darkMode, onToggleDarkMode }) {
   const navItems = [
     { id: 'quiz', label: 'Exámenes IAR', shortLabel: 'Exámenes', icon: CheckCircle2 },
     { id: 'theory', label: 'Teoría Completa', shortLabel: 'Teoría', icon: BookOpen },
@@ -13,7 +13,7 @@ export default function Navbar({ activeTab, setActiveTab, stats, onResetStats })
     <header
       className="sticky top-0 z-50 backdrop-blur-md border-b"
       style={{
-        backgroundColor: 'rgba(255, 249, 241, 0.94)',
+        backgroundColor: 'var(--nav-bg)',
         borderColor: 'var(--line)',
       }}
     >
@@ -106,6 +106,19 @@ export default function Navbar({ activeTab, setActiveTab, stats, onResetStats })
             >
               ✗ {stats.incorrect}
             </span>
+            <button
+              title={darkMode ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}
+              onClick={onToggleDarkMode}
+              className="p-1.5 rounded-lg border transition-colors"
+              style={{
+                backgroundColor: 'var(--cream-2)',
+                borderColor: 'var(--line)',
+                color: 'var(--ink)',
+              }}
+              aria-label={darkMode ? 'Modo claro' : 'Modo oscuro'}
+            >
+              {darkMode ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+            </button>
             <button
               title="Reiniciar estadísticas"
               onClick={onResetStats}
